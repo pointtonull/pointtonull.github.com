@@ -1,0 +1,10 @@
+---
+layout: default
+nav: blog
+---
+<article class="post">
+  <h1>{{ page.title }}</h1>
+  <p class="when"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+  {{ content }}
+</article>
+<p class="back"><a href="/blog/">← All posts</a></p>

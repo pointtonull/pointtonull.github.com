@@ -1,0 +1,15 @@
+title: Carlos M. Cabrera
+description: "Carlos M. Cabrera: Principal Software Engineer — Python, Automation & Applied Research. Glasgow, Scotland."
+url: https://www.pointtonull.dev
+lang: en
+author:
+  name: Carlos M. Cabrera
+
+permalink: /blog/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+feed:
+  path: blog/feed.xml
+exclude:
+  - README.md

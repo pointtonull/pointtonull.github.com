@@ -1,82 +1,30 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carlos M. Cabrera</title>
-<meta name="description" content="Carlos M. Cabrera: Principal Software Engineer — Python, Automation & Applied Research. Glasgow, Scotland.">
-<link rel="icon" type="image/png" href="images/favicon.png">
-<style>
-  :root {
-    --fg: #1d1d1f; --muted: #5f6368; --bg: #ffffff; --line: #e3e3e3; --link: #1a56b8;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --fg: #e8e8e8; --muted: #a0a4a8; --bg: #16181b; --line: #2c2f33; --link: #8ab4f8; }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--bg); color: var(--fg);
-    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  }
-  main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
-  header { display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
-  header img { width: 112px; height: 112px; border-radius: 50%; background: #d6d6d6; }
-  h1 { margin: 0; font-size: 2rem; line-height: 1.2; }
-  .label { margin: .25rem 0 .5rem; color: var(--muted); }
-  .links { margin: 0; padding: 0; list-style: none; display: flex; gap: 1rem; flex-wrap: wrap; }
-  a { color: var(--link); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  h2 {
-    margin: 2.5rem 0 .75rem; padding-bottom: .3rem; border-bottom: 1px solid var(--line);
-    font-size: 1rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
-  }
-  ul.plain { margin: 0; padding: 0; list-style: none; }
-  ul.plain li { margin: 0 0 .9rem; }
-  .when { color: var(--muted); font-variant-numeric: tabular-nums; }
-  .roles li { display: grid; grid-template-columns: 7.5rem 1fr; gap: .75rem; margin-bottom: .4rem; }
-</style>
-</head>
-<body>
-<main>
-  <header>
-    <img src="images/avatar.png" alt="">
-    <div>
-      <h1>Carlos M. Cabrera</h1>
-      <p class="label">Principal Software Engineer — Python, Automation &amp; Applied Research<br>Glasgow, Scotland, UK</p>
-      <ul class="links">
-        <li><a href="mailto:point.to@gmail.com">point.to@gmail.com</a></li>
-        <li><a href="https://www.linkedin.com/in/pointtonull">LinkedIn</a></li>
-        <li><a href="https://github.com/pointtonull">GitHub</a></li>
-      </ul>
-    </div>
-  </header>
+---
+layout: default
+title: Carlos M. Cabrera
+nav: projects
+---
+{% include profile.html %}
 
-  <h2>About</h2>
-  <p>Engineer with 14+ years in Python, data systems and automation, grounded in published research (optical science, machine learning). At Tripadvisor: leads the DBA team running a 400+ PostgreSQL fleet, delivered ~40% of a 50+ database PostgreSQL 15 upgrade in 11 weeks, cut critical queries from ~43 to under 10 minutes, and builds Claude Code agents that automate operational procedures. Earlier led Spire's Space Domain Awareness project to a successful pitch to U.S. intelligence agencies.</p>
+  <h2 id="projects">Projects</h2>
+  <div class="cards">
+  {%- for p in site.data.projects %}
+    <section class="card">
+      <h3>{% if p.url or p.repo %}<a href="{{ p.url | default: p.repo }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+      <p class="when">{{ p.meta }}</p>
+      <p>{{ p.blurb }}</p>
+      {%- if p.url and p.repo %}
+      <p class="more"><a href="{{ p.repo }}">Source on GitHub</a></p>
+      {%- endif %}
+    </section>
+  {%- endfor %}
+  </div>
 
-  <h2>Experience</h2>
-  <ul class="plain roles">
-    <li><span class="when">2025–</span><span>Principal Software Engineer / DBA Team Lead, <strong>Tripadvisor</strong></span></li>
-    <li><span class="when">2021–2025</span><span>Senior Software Engineer, <strong>Spire Global</strong></span></li>
-    <li><span class="when">2020–2021</span><span>Senior Software Engineer, <strong>Globality</strong></span></li>
-    <li><span class="when">2018–2019</span><span>Senior Python Developer, <strong>Google (Pointy)</strong></span></li>
-    <li><span class="when">2016–2018</span><span>Senior Software Engineer (Data Analytics), <strong>Alert Logic</strong></span></li>
-    <li><span class="when">2014–2016</span><span>Senior Data Analyst / Team Leader, <strong>Alert Logic</strong></span></li>
-    <li><span class="when">2012–2013</span><span>Researcher / Developer, <strong>Laser Optics Group</strong></span></li>
+  {%- if site.posts.size > 0 %}
+  <h2>Writing</h2>
+  <ul class="plain posts">
+    {%- for post in site.posts limit: 3 %}
+    <li><span class="when">{{ post.date | date: "%-d %b %Y" }}</span><a href="{{ post.url }}">{{ post.title }}</a></li>
+    {%- endfor %}
   </ul>
-
-  <h2>Research</h2>
-  <ul class="plain">
-    <li><a href="https://ri.conicet.gov.ar/handle/11336/93272">An automatic wrapped phase gradient-based method for spherical aberration correction in Digital Holographic Microscopy</a><br>
-      <span class="when">Óptica Pura y Aplicada, 2018.</span> A fast numerical method that automatically compensates phase curvature from the wrapped phase gradient of a reconstructed hologram, with no unwrapping, extra holograms or prior setup knowledge.</li>
-    <li><a href="https://anales.fisica.org.ar/index.php/analesafa/article/view/1956">Phase Aberration Correction by Shutter Effect of CMOS Sensors In Digital Holographic Microscopy</a><br>
-      <span class="when">AnalesAFA, 2014.</span> A digital image processing method to correct the phase aberrations introduced by the rolling shutter of CMOS sensors in Digital Holographic Microscopy.</li>
-    <li><a href="https://github.com/pointtonull/golsoft">GOLSoft</a> <span class="when">(Universidad Nacional de Salta, 2011–2013)</span><br>
-      Built an open-source Python framework for acquiring and processing digital holograms with machine-learning-based image analysis, applying agile methods to scientific research software.</li>
-  </ul>
-
-  <h2>Languages</h2>
-  <p>Spanish (native), English (fluent).</p>
-</main>
-</body>
-</html>
+  <p class="more"><a href="/blog/">All posts</a> · <a href="/blog/feed.xml">RSS</a></p>
+  {%- endif %}

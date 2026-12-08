@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+{% seo title=false %}
+{% feed_meta %}
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<nav class="top">
+  <a class="brand" href="/">Carlos M. Cabrera</a>
+  <span class="sections">
+    <a href="/#projects"{% if page.nav == "projects" %} aria-current="page"{% endif %}>Projects</a>
+    <a href="/blog/"{% if page.nav == "blog" %} aria-current="page"{% endif %}>Blog</a>
+    <a href="/cv/"{% if page.nav == "cv" %} aria-current="page"{% endif %}>CV</a>
+  </span>
+</nav>
+<main>
+{{ content }}
+</main>
+</body>
+</html>

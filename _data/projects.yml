@@ -1,0 +1,50 @@
+# Showcase on the home page, in this order. Blurbs are taken from each project's own README.
+- name: MyEyes!
+  url: https://www.pointtonull.dev/myeyes/
+  repo: https://github.com/pointtonull/myeyes
+  meta: Browser extension · TypeScript · 2026
+  blurb: >-
+    Accessibility-first dark mode for every website: an open-source browser extension that turns any site dark,
+    proactively, keyboard-driven, and easy on photophobic eyes. A fork of Dark Reader that keeps its dynamic-theme
+    engine, wrapped in a deliberately small, calm UI: one pane, no tabs, no wall of sliders.
+
+- name: decide
+  repo: https://github.com/pointtonull/decide
+  meta: Claude Code skill · Python · 2026 · early
+  blurb: >-
+    A Claude Code skill and a few terminal tools for making a decision together with an AI: it asks one question at
+    a time, you answer in a small TUI, and it does not know the answer in advance.
+
+- name: "CAT: Catch All Thoughts"
+  repo: https://github.com/pointtonull/cat-stick
+  meta: Firmware · C++ · BLE · 2026 · early
+  blurb: >-
+    A fork of Voice Stick for the M5Stack StickS3. It records on its own, with no host connected, and keeps each
+    message until a computer pulls it over BLE.
+
+- name: PyUnwrap
+  repo: https://github.com/pointtonull/pyunwrap
+  meta: C · Python · 2010–2015
+  blurb: >-
+    A very efficient phase unwrapper written in C, with Python bindings.
+
+- name: External Editor for Anki
+  url: https://ankiweb.net/shared/info/16727059
+  repo: https://github.com/pointtonull/anki-external_editor
+  meta: Anki add-on · Python · 2020–2022
+  blurb: >-
+    Replaces Anki's built-in HTML editor with the editor of your choice. I created it because I spent a lot of time
+    copying from Anki to vim, editing, and copying back.
+
+- name: Haystack
+  meta: Python · LLMs · 2026 · private repository
+  blurb: >-
+    Find the needle in a haystack of job postings. It runs on your own machine: it tailors your CV and writes a
+    cover letter for each posting, and a local web app collects postings, ranks them with a few pairwise
+    “which is better?” clicks, and tracks each application as a case.
+
+- name: TodoNauta
+  meta: Python · Claude Code · 2026 · not released yet
+  blurb: >-
+    A terminal project picker and a TODO.md task list that you and your Claude Code sessions work from together.
+    Each session takes one task, the list holds where everything stands, and you decide what comes next.

@@ -1,0 +1,12 @@
+---
+layout: default
+title: Blog
+nav: blog
+---
+<h1 class="page">Blog</h1>
+<ul class="plain posts">
+  {%- for post in site.posts %}
+  <li><span class="when">{{ post.date | date: "%-d %b %Y" }}</span><a href="{{ post.url }}">{{ post.title }}</a></li>
+  {%- endfor %}
+</ul>
+<p class="more"><a href="/blog/feed.xml">RSS feed</a></p>
