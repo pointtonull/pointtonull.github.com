@@ -1,206 +1,82 @@
-    <!-- Banner -->
-      <section id="banner">
-
-        <!--
-          ".inner" is set up as an inline-block so it automatically expands
-          in both directions to fit whatever's inside it. This means it won't
-          automatically wrap lines, so be sure to use line breaks where
-          appropriate (<br />).
-        -->
-
-        <div class="inner">
-            <img class="logo" src="images/avatar.png">
-        </div>
-
-        <!--
-        <div class="inner">
-          <header>
-            <h2>SNIPETS</h2>
-          </header>
-          <p>This is <strong>Twenty</strong>, a free<br />
-          responsive template.</p>
-          <footer>
-            <ul class="buttons vertical">
-              <li><a href="#main" class="button fit scrolly">Tell Me More</a></li>
-            </ul>
-          </footer>
-        </div>
-        -->
-
-        </div>
-
-      </section><html>
+<!doctype html>
+<html lang="en">
 <head>
-    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
-    <meta name="description" content="" />
-    <meta name="keywords" content="" />
-    <link rel="icon" type="image/png" href="/images/favicon.png">
-    <!--[if lte IE 8]><script src="css/ie/html5shiv.js"></script><![endif]-->
-    <script src="/js/jquery.min.js"></script>
-    <script src="/js/jquery.dropotron.min.js"></script>
-    <script src="/js/skel.min.js"></script>
-    <script src="/js/skel-layers.min.js"></script>
-    <script src="/js/init.js"></script>
-    <script defer src="https://use.fontawesome.com/releases/v5.6.3/js/all.js" integrity="sha384-EIHISlAOj4zgYieurP0SdoiBYfGJKkgWedPHH4jCzpCXLmzVsw1ouK59MuUtP4a1" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="/css/custom.css" />
-    <link rel="stylesheet" href="/css/pygment.css" />
-    <script src="//cdnjs.cloudflare.com/ajax/libs/modernizr/2.6.2/modernizr.min.js"></script>
-    <link href="//netdna.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
-    <link  href="http://fonts.googleapis.com/css?family=Anonymous+Pro:regular,italic,bold,bolditalic" rel="stylesheet" type="text/css" >
-    <noscript>
-        <link rel="stylesheet" href="/css/skel.css" />
-        <link rel="stylesheet" href="/css/style.css" />
-        <link rel="stylesheet" href="/css/style-noscript.css" />
-    </noscript>
-    <!--[if lte IE 8]><link rel="stylesheet" href="/css/ie/v8.css" /><![endif]-->
-    <!--[if lte IE 9]><link rel="stylesheet" href="/css/ie/v9.css" /><![endif]-->
-
-    <title> Changelog </title>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos M. Cabrera</title>
+<meta name="description" content="Carlos M. Cabrera: Principal Software Engineer — Python, Automation & Applied Research. Glasgow, Scotland.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<style>
+  :root {
+    --fg: #1d1d1f; --muted: #5f6368; --bg: #ffffff; --line: #e3e3e3; --link: #1a56b8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #e8e8e8; --muted: #a0a4a8; --bg: #16181b; --line: #2c2f33; --link: #8ab4f8; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  header { display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
+  header img { width: 112px; height: 112px; border-radius: 50%; background: #d6d6d6; }
+  h1 { margin: 0; font-size: 2rem; line-height: 1.2; }
+  .label { margin: .25rem 0 .5rem; color: var(--muted); }
+  .links { margin: 0; padding: 0; list-style: none; display: flex; gap: 1rem; flex-wrap: wrap; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h2 {
+    margin: 2.5rem 0 .75rem; padding-bottom: .3rem; border-bottom: 1px solid var(--line);
+    font-size: 1rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+  }
+  ul.plain { margin: 0; padding: 0; list-style: none; }
+  ul.plain li { margin: 0 0 .9rem; }
+  .when { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .roles li { display: grid; grid-template-columns: 7.5rem 1fr; gap: .75rem; margin-bottom: .4rem; }
+</style>
 </head>
-
-<body class="index loading">
-
-
-
-    <!-- Header -->
-    <header id="header" class="alt">
-        <h1 class="logo">
-            <a href="http://pointtonull.github.io">Changelog, <span>notes</span></a>
-        </h1>
-        <nav id="nav">
-            <ul>
-                <!-- <li class="current"><a href="index.html">Welcome</a></li> -->
-                        <li><a href="http://pointtonull.github.io/about">About</a></li>
-                <li class="submenu">
-                    <a href="http://pointtonull.github.io/blog">Blog</a>
-                    <ul>
-                            <li >
-                                <a href="http://pointtonull.github.io/category/translation/">Translation</a>
-                            </li>
-                    </ul>
-                </li>
-                <li><a href="#" class="button special">Sign Up</a></li>
-            </ul>
-        </nav>
-    </header>
-
-<!-- Main -->
-<article id="main">
-
-  <header class="special container">
-    <i class="icon fas fa-bicycle"></i>
-    <h2>Carlos M. Cabrera</h2>
-    <p>
-        Work in progress. I started using <strong>Pelican</strong> to build the
-        site.<br />
-
-        I am still orginizing the content and customizing the template.<br />
-    </p>
+<body>
+<main>
+  <header>
+    <img src="images/avatar.png" alt="">
+    <div>
+      <h1>Carlos M. Cabrera</h1>
+      <p class="label">Principal Software Engineer — Python, Automation &amp; Applied Research<br>Glasgow, Scotland, UK</p>
+      <ul class="links">
+        <li><a href="mailto:point.to@gmail.com">point.to@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/pointtonull">LinkedIn</a></li>
+        <li><a href="https://github.com/pointtonull">GitHub</a></li>
+      </ul>
+    </div>
   </header>
 
-<!--  <section class="wrapper style2 container special-alt">
-    <div class="row half">
-      <div class="8u">
-        <header>
-          <h2>Behold the <strong>icons</strong> that visualize what you’re all about. or just take up space. your call bro.</h2>
-        </header>
-        <p>Sed tristique purus vitae volutpat ultrices. Aliquam eu elit eget arcu comteger ut fermentum lorem. Lorem ipsum dolor sit amet. Sed tristique purus vitae volutpat ultrices. eu elit eget commodo. Sed tristique purus vitae volutpat ultrices. Aliquam eu elit eget arcu commodo.</p>
-        <footer>
-          <ul class="buttons">
-            <li><a href="#" class="button">Find Out More</a></li>
-          </ul>
-        </footer>
-      </div>
-      <div class="4u skel-cell-important">
-        <ul class="feature-icons">
-          <li><span class="icon fa-clock-o"><span class="label">Feature 1</span></span></li>
-          <li><span class="icon fa-volume-up"><span class="label">Feature 2</span></span></li>
-          <li><span class="icon fa-laptop"><span class="label">Feature 3</span></span></li>
-          <li><span class="icon fa-inbox"><span class="label">Feature 4</span></span></li>
-          <li><span class="icon fa-lock"><span class="label">Feature 5</span></span></li>
-          <li><span class="icon fa-cog"><span class="label">Feature 6</span></span></li>
-        </ul>
-      </div>
-    </div>
-  </section>-->
+  <h2>About</h2>
+  <p>Engineer with 14+ years in Python, data systems and automation, grounded in published research (optical science, machine learning). At Tripadvisor: leads the DBA team running a 400+ PostgreSQL fleet, delivered ~40% of a 50+ database PostgreSQL 15 upgrade in 11 weeks, cut critical queries from ~43 to under 10 minutes, and builds Claude Code agents that automate operational procedures. Earlier led Spire's Space Domain Awareness project to a successful pitch to U.S. intelligence agencies.</p>
 
-  <!-- Two -->
-  <section class="wrapper style1 container special">
-    <div class="row">
+  <h2>Experience</h2>
+  <ul class="plain roles">
+    <li><span class="when">2025–</span><span>Principal Software Engineer / DBA Team Lead, <strong>Tripadvisor</strong></span></li>
+    <li><span class="when">2021–2025</span><span>Senior Software Engineer, <strong>Spire Global</strong></span></li>
+    <li><span class="when">2020–2021</span><span>Senior Software Engineer, <strong>Globality</strong></span></li>
+    <li><span class="when">2018–2019</span><span>Senior Python Developer, <strong>Google (Pointy)</strong></span></li>
+    <li><span class="when">2016–2018</span><span>Senior Software Engineer (Data Analytics), <strong>Alert Logic</strong></span></li>
+    <li><span class="when">2014–2016</span><span>Senior Data Analyst / Team Leader, <strong>Alert Logic</strong></span></li>
+    <li><span class="when">2012–2013</span><span>Researcher / Developer, <strong>Laser Optics Group</strong></span></li>
+  </ul>
 
-      <div class="4u">
+  <h2>Research</h2>
+  <ul class="plain">
+    <li><a href="https://ri.conicet.gov.ar/handle/11336/93272">An automatic wrapped phase gradient-based method for spherical aberration correction in Digital Holographic Microscopy</a><br>
+      <span class="when">Óptica Pura y Aplicada, 2018.</span> A fast numerical method that automatically compensates phase curvature from the wrapped phase gradient of a reconstructed hologram, with no unwrapping, extra holograms or prior setup knowledge.</li>
+    <li><a href="https://anales.fisica.org.ar/index.php/analesafa/article/view/1956">Phase Aberration Correction by Shutter Effect of CMOS Sensors In Digital Holographic Microscopy</a><br>
+      <span class="when">AnalesAFA, 2014.</span> A digital image processing method to correct the phase aberrations introduced by the rolling shutter of CMOS sensors in Digital Holographic Microscopy.</li>
+    <li><a href="https://github.com/pointtonull/golsoft">GOLSoft</a> <span class="when">(Universidad Nacional de Salta, 2011–2013)</span><br>
+      Built an open-source Python framework for acquiring and processing digital holograms with machine-learning-based image analysis, applying agile methods to scientific research software.</li>
+  </ul>
 
-        <section class="blog-summary">
-          <span class="icon feature">
-              <i class="icon feature fas fa-brain"></i>
-          </span>
-          <header>
-            <a href="http://pointtonull.github.io/blog/excelencia" rel='bookmark'><h3>La búsqueda de la excelencia en la programación</h3></a>
-          </header>
-          <p>This is the translation of The Pursuit of Excellence in Programming I wrote to share the love with esDebian community some time ago. Encontré hace poco este excelente articulo escrito por...</p>
-          <footer>
-              <ul class="buttons">
-                  <li><a href="http://pointtonull.github.io/blog/excelencia" class="button small">Read More</a></li>
-              </ul>
-          </footer>
-        </section>
-
-      </div>
-
-    </div> <!-- /.row -->
-
-
-<div class="row ">
-
-    <div class="4u pagination-left">
-        <section>
-            <header>
-                &nbsp;
-            </header>
-        </section>
-    </div>
-
-    <div class="4u pagination-middle">
-        <section>
-            <header>Page 1 / 1</header>
-        </section>
-    </div>
-
-    <div class="4u pagination-right">
-        <section>
-            <header>
-            </header>
-        </section>
-    </div>
-
-</div>
-
-
-  </section> <!-- /section -->
-
-</article>
-
-
-
-<!-- Footer -->
-<footer id="footer">
-
-    <ul class="icons">
-            <a href="https://www.linkedin.com/in/pointtonull">
-                <li class="icon circle fab fa-linkedin">
-                    <span class="label">linkedin</span>
-                </li>
-            </a>
-            <a href="https://github.com/pointtonull">
-                <li class="icon circle fab fa-github">
-                    <span class="label">github</span>
-                </li>
-            </a>
-    </ul>
-
-</footer>
+  <h2>Languages</h2>
+  <p>Spanish (native), English (fluent).</p>
+</main>
 </body>
 </html>
