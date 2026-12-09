@@ -1,8 +1,13 @@
 # Showcase on the home page, in this order. Blurbs are taken from each project's own README.
+# image: a 960x640 still in images/projects/ (from the project's own screenshots; Search tools/site_cards/); alt: what it shows.
 - name: MyEyes!
   url: https://www.pointtonull.dev/myeyes/
   repo: https://github.com/pointtonull/myeyes
   meta: Browser extension · TypeScript · 2026
+  image: /images/projects/myeyes.jpg
+  alt: >-
+    MyEyes!'s mascot, a purple blob, squinting at a glaring bright laptop screen, then smiling in glasses at a
+    calm dark one.
   blurb: >-
     Accessibility-first dark mode for every website: an open-source browser extension that turns any site dark,
     proactively, keyboard-driven, and easy on photophobic eyes. A fork of Dark Reader that keeps its dynamic-theme
@@ -11,6 +16,10 @@
 - name: decide
   repo: https://github.com/pointtonull/decide
   meta: Claude Code skill · Python · 2026 · early
+  image: /images/projects/decide.png
+  alt: >-
+    Two terminal screens of decide: a yes/no question, "Is a week enough to try it?", answered with y, n or d, and
+    a choose screen, "Where do we meet?", with the options the office, the park and online, answered with a, b or c.
   blurb: >-
     A Claude Code skill and a few terminal tools for making a decision together with an AI: it asks one question at
     a time, you answer in a small TUI, and it does not know the answer in advance.
@@ -18,6 +27,10 @@
 - name: "CAT: Catch All Thoughts"
   repo: https://github.com/pointtonull/cat-stick
   meta: Firmware · C++ · BLE · 2026 · early
+  image: /images/projects/cat.png
+  alt: >-
+    Six status screens of the CAT stick, each a close-up of a cartoon cat: ready, listening with a headphone,
+    thinking, pairing with a Bluetooth sign, asleep, and an error with an exclamation mark.
   blurb: >-
     A fork of Voice Stick for the M5Stack StickS3. It records on its own, with no host connected, and keeps each
     message until a computer pulls it over BLE.
@@ -25,6 +38,10 @@
 - name: PyUnwrap
   repo: https://github.com/pointtonull/pyunwrap
   meta: C · Python · 2010–2015
+  image: /images/projects/pyunwrap.jpg
+  alt: >-
+    A wrapped phase image, a banded grey pattern with sudden jumps, next to the same surface unwrapped: a smooth
+    height map shaded from blue to red.
   blurb: >-
     A very efficient phase unwrapper written in C, with Python bindings.
 
@@ -32,12 +49,20 @@
   url: https://ankiweb.net/shared/info/16727059
   repo: https://github.com/pointtonull/anki-external_editor
   meta: Anki add-on · Python · 2020–2022
+  image: /images/projects/anki-external-editor.png
+  alt: >-
+    Anki's card editor with a Back field holding a three-item list, and a Vim window open over it that shows the
+    field's HTML.
   blurb: >-
     Replaces Anki's built-in HTML editor with the editor of your choice. I created it because I spent a lot of time
     copying from Anki to vim, editing, and copying back.
 
 - name: Haystack
   meta: Python · LLMs · 2026 · private repository
+  image: /images/projects/haystack.png
+  alt: >-
+    Haystack's compare screen, with made-up data: two job postings side by side, each with its pay, the skills on
+    the resume that match, and buttons to create a rule, try harder or ignore it.
   blurb: >-
     Find the needle in a haystack of job postings. It runs on your own machine: it tailors your CV and writes a
     cover letter for each posting, and a local web app collects postings, ranks them with a few pairwise
@@ -45,6 +70,10 @@
 
 - name: TodoNauta
   meta: Python · Claude Code · 2026 · not released yet
+  image: /images/projects/todonauta.png
+  alt: >-
+    TodoNauta's terminal project picker, with made-up projects: a table of tasks in progress, blocked and open
+    per project, and below it the selected project's TODO.md.
   blurb: >-
     A terminal project picker and a TODO.md task list that you and your Claude Code sessions work from together.
     Each session takes one task, the list holds where everything stands, and you decide what comes next.

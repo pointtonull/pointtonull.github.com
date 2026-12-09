@@ -9,12 +9,17 @@ nav: projects
   <div class="cards">
   {%- for p in site.data.projects %}
     <section class="card">
-      <h3>{% if p.url or p.repo %}<a href="{{ p.url | default: p.repo }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
-      <p class="when">{{ p.meta }}</p>
-      <p>{{ p.blurb }}</p>
-      {%- if p.url and p.repo %}
-      <p class="more"><a href="{{ p.repo }}">Source on GitHub</a></p>
+      {%- if p.image %}
+      <img src="{{ p.image }}" alt="{{ p.alt | escape }}" width="960" height="640" loading="lazy">
       {%- endif %}
+      <div class="text">
+        <h3>{% if p.url or p.repo %}<a href="{{ p.url | default: p.repo }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+        <p class="when">{{ p.meta }}</p>
+        <p>{{ p.blurb }}</p>
+        {%- if p.url and p.repo %}
+        <p class="more"><a href="{{ p.repo }}">Source on GitHub</a></p>
+        {%- endif %}
+      </div>
     </section>
   {%- endfor %}
   </div>
