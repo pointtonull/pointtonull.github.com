@@ -1,8 +1,11 @@
 # Showcase on the home page, in this order. Blurbs are taken from each project's own README.
+# install_url / install_label: optional button under the blurb (a store listing).
 # image: a 960x640 still in images/projects/ (from the project's own screenshots; Search tools/site_cards/); alt: what it shows.
 - name: MyEyes!
   url: https://www.pointtonull.dev/myeyes/
   repo: https://github.com/pointtonull/myeyes
+  install_url: https://addons.mozilla.org/en-US/firefox/addon/myeyes-dark-mode/
+  install_label: Install from Mozilla Add-ons
   meta: Browser extension · TypeScript · 2026
   image: /images/projects/myeyes.jpg
   alt: >-

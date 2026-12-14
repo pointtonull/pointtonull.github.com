@@ -16,6 +16,9 @@ nav: projects
         <h3>{% if p.url or p.repo %}<a href="{{ p.url | default: p.repo }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
         <p class="when">{{ p.meta }}</p>
         <p>{{ p.blurb }}</p>
+        {%- if p.install_url %}
+        <p><a class="button" href="{{ p.install_url }}">{{ p.install_label | default: "Install" }}</a></p>
+        {%- endif %}
         {%- if p.url and p.repo %}
         <p class="more"><a href="{{ p.repo }}">Source on GitHub</a></p>
         {%- endif %}

@@ -44,6 +44,8 @@ ul.plain li { margin: 0 0 .9rem; }
 .card h3 { margin: 0; font-size: 1.15rem; }
 .card p { margin: .35rem 0 0; }
 .card .when { font-size: .9rem; margin-top: .1rem; }
+.card .button { display: inline-block; margin-top: .4rem; padding: .45rem .9rem; border-radius: 6px; background: var(--link); color: var(--bg); font-weight: 600; text-decoration: none; }
+.card .button:hover, .card .button:focus-visible { text-decoration: underline; }
 
 .posts li { display: grid; grid-template-columns: 7.5rem 1fr; gap: .75rem; margin-bottom: .5rem; }
 h1.page { margin-bottom: 1.5rem; }
