@@ -19,6 +19,40 @@ nav: cv
     <li><span class="when">2012–2013</span><span>Researcher / Developer, <strong>Laser Optics Group</strong></span></li>
   </ul>
 
+  <h2>Projects</h2>
+  <ul class="plain projects">
+    <li><a href="https://www.pointtonull.dev/myeyes/">MyEyes!</a> <span class="when">(2026)</span><br>
+      Open-source (MIT) dark-mode browser extension for every website: proactive, keyboard-driven and easy on photophobic eyes. A fork of Dark Reader that keeps its dynamic-theme engine, with a deliberately small UI: one pane, no tabs, no wall of sliders. Published on Mozilla Add-ons.
+      <span class="when">TypeScript · Browser Extensions · Accessibility</span></li>
+    <li><a href="https://github.com/pointtonull/decide">decide</a> <span class="when">(2026)</span><br>
+      A Claude Code skill and terminal tools for making a decision together with an AI: it asks one question at a time, you answer in a small terminal UI, and it does not know the answer in advance. Early stage.
+      <span class="when">Python · Claude Code · Terminal UI</span></li>
+    <li><a href="https://github.com/pointtonull/cat-stick">CAT: Catch All Thoughts</a> <span class="when">(2026)</span><br>
+      Fork of the Voice Stick firmware for the M5Stack StickS3 that records on its own, with no host connected, and keeps each message until a computer pulls it over Bluetooth LE. Early stage.
+      <ul>
+        <li>Added a local record trigger, event tones and a message store in LittleFS where each recording is committed by rename and never overwritten.</li>
+        <li>Added sync RPCs over BLE (list, read, delete); a delete must quote the file's exact length and SHA-256.</li>
+        <li>Wrote the host tools: a Docker-based firmware build, app-only flashing and BLE sync scripts.</li>
+      </ul>
+      <span class="when">C++ · ESP-IDF · Bluetooth LE · Embedded Firmware</span></li>
+    <li><a href="https://github.com/pointtonull/pyunwrap">PyUnwrap</a> <span class="when">(2010–2015)</span><br>
+      A very efficient phase unwrapper written in C, with a Python and mayavi2 interface.
+      <span class="when">C · Python · Phase Unwrapping · Image Processing</span></li>
+    <li><a href="https://ankiweb.net/shared/info/16727059">External Editor for Anki</a> <span class="when">(2020)</span><br>
+      Anki add-on that opens a field's HTML in the editor of your choice, built to end the loop of copying from Anki to vim, editing and copying back. Published on AnkiWeb.
+      <span class="when">Python · Anki Add-on</span></li>
+    <li>Haystack <span class="when">(2026)</span><br>
+      Job-search tool that runs on your own machine: tailors a JSON Resume and writes a cover letter for each posting, and runs a local web app that collects postings, ranks them with pairwise "which is better?" clicks and tracks each application as a case. Private repository.
+      <ul>
+        <li>Event-sourced lead and case ledger: a SQLite cache over append-only event files that several devices can sync.</li>
+        <li>LLM layer that works with OpenAI or Anthropic and an optional local model; Docker-first install, no server or account.</li>
+      </ul>
+      <span class="when">Python · LLMs · Flask · SQLite · Docker</span></li>
+    <li>TodoNauta <span class="when">(2026)</span><br>
+      A terminal project picker and a TODO.md task list that you and your Claude Code sessions work from together. Each session takes one task, the list holds where everything stands, and you decide what comes next. Not released yet.
+      <span class="when">Python · Claude Code</span></li>
+  </ul>
+
   <h2>Research</h2>
   <ul class="plain">
     <li><a href="https://ri.conicet.gov.ar/handle/11336/93272">An automatic wrapped phase gradient-based method for spherical aberration correction in Digital Holographic Microscopy</a><br>

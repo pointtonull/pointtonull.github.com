@@ -33,6 +33,8 @@ h2 {
 }
 ul.plain { margin: 0; padding: 0; list-style: none; }
 ul.plain li { margin: 0 0 .9rem; }
+ul.plain ul { margin: .3rem 0; padding-left: 1.25rem; }
+ul.plain ul li { margin: 0 0 .25rem; }
 .when { color: var(--muted); font-variant-numeric: tabular-nums; }
 .roles li { display: grid; grid-template-columns: 7.5rem 1fr; gap: .75rem; margin-bottom: .4rem; }
 .more { margin: .5rem 0 0; }
