@@ -60,6 +60,20 @@
     Replaces Anki's built-in HTML editor with the editor of your choice. I created it because I spent a lot of time
     copying from Anki to vim, editing, and copying back.
 
+- name: Color Coding Groups for Anki
+  url: https://ankiweb.net/shared/info/267803161
+  repo: https://github.com/pointtonull/anki-colorcoding-groups
+  meta: Anki add-on · Python · 2026
+  image: /images/projects/anki-color-coding.png
+  alt: >-
+    Anki's card editor with the names Ada Lovelace and Charles Babbage in bold pink, London and Cambridge in blue
+    and 1843 in yellow, above the add-on's table of groups: Code in green, Dates in yellow, People in pink and bold,
+    Places in blue.
+  blurb: >-
+    Colours words automatically, by group. Put "Paris" and "Kyoto" in a Places group and every occurrence in your
+    notes is coloured as you edit; change the group's colour once and all its words follow. It builds on
+    ColorCoding by Marc Schubert.
+
 - name: Haystack
   meta: Python · LLMs · 2026 · private repository
   image: /images/projects/haystack.png
@@ -72,7 +86,8 @@
     “which is better?” clicks, and tracks each application as a case.
 
 - name: TodoNauta
-  meta: Python · Claude Code · 2026 · not released yet
+  repo: https://github.com/pointtonull/TodoNauta
+  meta: Python · Claude Code · 2026
   image: /images/projects/todonauta.png
   alt: >-
     TodoNauta's terminal project picker, with made-up projects: a table of tasks in progress, blocked and open

@@ -41,6 +41,13 @@ nav: cv
     <li><a href="https://ankiweb.net/shared/info/16727059">External Editor for Anki</a> <span class="when">(2020)</span><br>
       Anki add-on that opens a field's HTML in the editor of your choice, built to end the loop of copying from Anki to vim, editing and copying back. Published on AnkiWeb.
       <span class="when">Python · Anki Add-on</span></li>
+    <li><a href="https://ankiweb.net/shared/info/267803161">Color Coding Groups for Anki</a> <span class="when">(2026)</span><br>
+      Anki add-on that colours words automatically, by group: put "Paris" and "Kyoto" in a Places group and every occurrence is coloured as you edit, and changing the group's colour recolours its words in every note. Builds on ColorCoding by Marc Schubert. Published on AnkiWeb; source on GitHub.
+      <ul>
+        <li>Added groups with a colour and a bold flag, smart-case matching as in vim, a keyboard-first group picker, and deck-wide colouring that one undo step reverts.</li>
+        <li>Suggests colours so that groups with a similar meaning get similar ones: it embeds each group's name and words (OpenAI-compatible service or local Ollama) and walks the shortest tour through the groups around the colour wheel.</li>
+      </ul>
+      <span class="when">Python · Anki Add-on · Embeddings</span></li>
     <li>Haystack <span class="when">(2026)</span><br>
       Job-search tool that runs on your own machine: tailors a JSON Resume and writes a cover letter for each posting, and runs a local web app that collects postings, ranks them with pairwise "which is better?" clicks and tracks each application as a case. Private repository.
       <ul>
@@ -48,8 +55,8 @@ nav: cv
         <li>LLM layer that works with OpenAI or Anthropic and an optional local model; Docker-first install, no server or account.</li>
       </ul>
       <span class="when">Python · LLMs · Flask · SQLite · Docker</span></li>
-    <li>TodoNauta <span class="when">(2026)</span><br>
-      A terminal project picker and a TODO.md task list that you and your Claude Code sessions work from together. Each session takes one task, the list holds where everything stands, and you decide what comes next. Not released yet.
+    <li><a href="https://github.com/pointtonull/TodoNauta">TodoNauta</a> <span class="when">(2026)</span><br>
+      A terminal project picker and a TODO.md task list that you and your Claude Code sessions work from together. Each session takes one task, the list holds where everything stands, and you decide what comes next. Open source (MIT), on PyPI.
       <span class="when">Python · Claude Code</span></li>
   </ul>
 
